@@ -1,3 +1,0 @@
-# Bash scripts must keep Unix line endings, even when cloned on Windows.
-*.sh            text eol=lf
-cluster.conf*   text eol=lf
